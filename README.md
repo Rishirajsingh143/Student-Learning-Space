@@ -2,7 +2,9 @@
 This is my GitHub repository
 <br>
 
-<h1>Here we are going to give a platform for students to showcase there skills</h1>
+Here we are going to give a platform for students to showcase there skills
+
+<p>hii we are modified this page </p>
 
 
 
